@@ -60,4 +60,7 @@ dependencies {
     implementation (libs.firebase.firestore)
     implementation (libs.lottie)
     implementation(libs.androidx.core.splashscreen)
+    implementation(libs.androidx.core.ktx.v1160)
+    implementation(libs.androidx.appcompat.v171)
+    implementation(libs.glide)
 }
