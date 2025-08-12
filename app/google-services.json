@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951336965963",
+    "project_id": "cse227-advandroid",
+    "storage_bucket": "cse227-advandroid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951336965963:android:85ec2f493e2a7d4989bace",
+        "android_client_info": {
+          "package_name": "com.example.advance_android_cse227"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwfaJVzV1p-Q_tQ2PGyCS-QfdDdh15rTk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
